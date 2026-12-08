@@ -33,7 +33,7 @@ I'm an **Informatics Engineering student** who enjoys exploring
 technology, building projects, and learning new things along the way.
 
 - 🎓 Informatics Engineering Student
-- 💻 Interested in Web Development and IoT
+- 💻 Interested in Web Development and design
 - 🌐 Currently exploring Web Development
 - 🎮 Gamer, manga & anime lover
 - 🎵 I listen to almost everything
